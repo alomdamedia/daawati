@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إكستنشن كروم — دعواتي</title>
+<meta name="theme-color" content="#0f4c3a">
+<style>
+:root{--sand:#f4eee1;--card:#fffdf7;--ink:#17211d;--ink2:#55605a;--green:#0f4c3a;--gold:#b8912f;--line:rgba(15,76,58,.14)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sand);color:var(--ink);
+  font-family:-apple-system,"Segoe UI",Tahoma,"Noto Naskh Arabic",sans-serif;
+  background-image:radial-gradient(circle at 12% 4%,rgba(184,145,47,.10),transparent 42%),
+                   radial-gradient(circle at 88% 96%,rgba(15,76,58,.10),transparent 46%);
+  min-height:100vh}
+.wrap{max-width:620px;margin:0 auto;padding:22px 16px 48px}
+header{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+header img{width:44px;height:44px;border-radius:12px}
+header h1{font-size:19px;margin:0;color:var(--green)}
+header p{margin:2px 0 0;font-size:12px;color:var(--ink2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;
+  box-shadow:0 8px 24px rgba(23,33,29,.07);margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 20px;
+  border-radius:13px;background:var(--green);color:#fdfaf1;font-weight:800;font-size:14px;text-decoration:none}
+.btn.ghost{background:rgba(15,76,58,.08);color:var(--green)}
+.btn.block{width:100%}
+.steps{counter-reset:s;margin:12px 0 0;padding:0;list-style:none}
+.steps li{counter-increment:s;position:relative;padding-right:34px;margin-bottom:12px;font-size:13.5px;line-height:1.85}
+.steps li:before{content:counter(s);position:absolute;right:0;top:2px;width:23px;height:23px;border-radius:50%;
+  background:var(--green);color:#fff;font-size:11.5px;font-weight:800;display:flex;align-items:center;justify-content:center}
+code{background:rgba(15,76,58,.08);padding:2px 7px;border-radius:6px;font-size:12.5px;direction:ltr;display:inline-block}
+h2{font-size:15px;color:var(--green);margin:0 0 8px}
+ul.feat{margin:8px 0 0;padding-right:18px;font-size:13.5px;line-height:1.9;color:#22302a}
+.note{background:rgba(184,145,47,.1);border:1px solid rgba(184,145,47,.25);border-radius:12px;padding:11px 13px;
+  font-size:12px;line-height:1.8;color:#6d5310;margin-top:12px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+footer{text-align:center;font-size:11.5px;color:var(--ink2);margin-top:18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="icon-128.png" alt="">
+    <div>
+      <h1>إكستنشن كروم — دعواتي</h1>
+      <p>مواقيت الصلاة وتنبيهاتها + ذكر اليوم، جوه المتصفح.</p>
+    </div>
+  </header>
+
+  <div class="card">
+    <h2>حمّل الإكستنشن</h2>
+    <p style="font-size:13.5px;line-height:1.9;color:#22302a;margin:0 0 12px">
+      ملف واحد صغير (ZIP). مفيش متجر كروم، مفيش تسجيل، مفيش دفع.
+    </p>
+    <a class="btn block" href="daawati-extension.zip" download>نزّل ملف الإكستنشن (ZIP)</a>
+    <div class="note">الملف آمن ومفتوح: تقدر تفتحه بـZIP وتشوف كل الكود قبل التركيب.</div>
+  </div>
+
+  <div class="card">
+    <h2>خطوات التركيب (مرة واحدة)</h2>
+    <ol class="steps">
+      <li>نزّل ملف <b>daawati-extension.zip</b> من الزرار اللي فوق.</li>
+      <li><b>فك ضغط</b> الملف (كليك يمين ← Extract All / استخراج الكل) — هتطلع فولدر اسمها <code>daawati-extension</code>.</li>
+      <li>افتح كروم واكتب في شريط العنوان: <code>chrome://extensions</code></li>
+      <li>شغّل <b>وضع المطوّر (Developer mode)</b> — الزرار في أعلى يمين الصفحة.</li>
+      <li>اضغط <b>Load unpacked</b> (تحميل غير مُحزَّم) واختار الفولدر اللي فكيته.</li>
+      <li>هتلاقي أيقونة «دعواتي» جنب شريط العنوان — اضغط عليها تشوف المواقيت. ثبّتها من أيقونة البازل عشان تفضل ظاهرة.</li>
+    </ol>
+    <div class="note">بيشتغل كمان على <b>Microsoft Edge</b> بنفس الخطوات من <code>edge://extensions</code>.</div>
+  </div>
+
+  <div class="card">
+    <h2>بيعمل إيه؟</h2>
+    <ul class="feat">
+      <li>مواقيت الصلاة النهاردة لمكانك (GPS أو اختيار مدينة يدوي).</li>
+      <li>الصلاة الجاية وعد تنازلي ليها في النافذة.</li>
+      <li>تنبيه قبل كل صلاة (١٠ دقايق افتراضي، وتقدر تغيّره) + تنبيه وقت الصلاة نفسها.</li>
+      <li>ذكر كل ٣ ساعات (تقدر تقفله).</li>
+      <li>ذكر اليوم + زرار تواصل معانا على واتساب + لينك التطبيق الكامل.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>باقي التطبيق</h2>
+    <p style="font-size:13.5px;line-height:1.9;margin:0 0 12px;color:#22302a">
+      الأبلكيشن الكامل (قرآن كامل، ٣٦ ألف حديث، أذكار، فقه) على الموبايل:
+    </p>
+    <div class="links">
+      <a class="btn ghost" href="https://alomdamedia.github.io/" target="_blank" rel="noopener">افتح تطبيق دعواتي</a>
+      <a class="btn ghost" href="https://wa.me/201555772577" target="_blank" rel="noopener">تواصل معانا</a>
+    </div>
+  </div>
+
+  <footer>دعواتي — مجاني بالكامل، بدون إعلانات ولا واترمارك.</footer>
+</div>
+</body>
+</html>
